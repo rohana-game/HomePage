@@ -40,7 +40,7 @@
     "lint"
   ],
   "scripts": {
-    "build": "atool-build && cp index.html dist",
+    "build": "atool-build && cp index.html dist && mkdir -p dist/images && cp -r src/images/. dist/images/",
     "lint": "eslint --ext .js,.jsx src/",
     "eslint-fix": "eslint --fix src/ --ext .js,.jsx",
     "start": "dora --plugins webpack",
